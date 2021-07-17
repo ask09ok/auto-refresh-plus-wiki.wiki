@@ -33,3 +33,7 @@ Some email providers may flag ARP's email alert feature as suspicious activity a
 3. Click **Create filter**.
 4. Check the **Never send it to Spam** box.
 5. Click **Create filter**.
+
+---
+
+If you have further questions, please [contact us for more help](https://autorefresh.io/contact/) by choosing **General Inquiry** from the **Select Reason** dropdown. We'll get back to you as soon as possible.
