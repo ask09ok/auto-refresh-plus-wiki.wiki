@@ -1,1 +1,0 @@
-Sadly, no. ARP only refreshes webpages, and cannot be used to pass captcha tests.
