@@ -1,5 +1,5 @@
 ---
 
-[[Back to the FAQ|faq]]
+[[FAQ|faq]]
 
 [[Glossary|glossary]]
