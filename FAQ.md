@@ -11,7 +11,7 @@ The Auto Clicker feature is still in development, and it may not work on certain
 
 If you encounter a link that doesn't work, please [**send us a bug report**](https://autorefresh.io/contact/) with the URL you were refreshing, the URL you were attempting to auto click, and the target text/regex you were using. Please make sure to select "Bug Report" in the Select Reason dropdown. We'll review the report and get back to you as soon as possible. 
 
-![Please make sure to select "Bug Report" in the Select Reason dropdown.](https://i.imgur.com/TSYsfvj.png)
+![Please make sure to select "Bug Report" in the Select Reason dropdown.](https://i.imgur.com/3emxws6.png)
 <br/><br/>
 
 ### Can Auto Refresh Pro Fill Out Captchas for Me?
@@ -34,7 +34,7 @@ Some email providers may flag ARP's email alert feature as suspicious activity a
 4. Check the **Never send it to Spam** box.
 5. Click **Create filter**.
 
-![Gmail ARP whitelist walkthrough](https://i.imgur.com/8Frg8OH.gif)
+![Gmail ARP whitelist walkthrough](https://i.imgur.com/OtIbWlD.gif)
 
 ---
 <br/><br/>
