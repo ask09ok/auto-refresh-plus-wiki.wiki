@@ -1,6 +1,6 @@
-[Why Does the Page Monitor's "Auto Clicker" Not Work Sometimes?](#toc_1)\
-[Can Auto Refresh Pro Fill Out Captchas for Me?](#toc_2)\
-[What Permissions Does Auto Refresh Pro Require?](#toc_3)
+[Why Does the Page Monitor's "Auto Clicker" Not Work Sometimes?](#why-does-the-page-monitors-auto-clicker-not-work-sometimes)\
+[Can Auto Refresh Pro Fill Out Captchas for Me?](#can-auto-refresh-pro-fill-out-captchas-for-me)\
+[What Permissions Does Auto Refresh Pro Require?](#what-permissions-does-auto-refresh-pro-require)
 
 ### Why Does the Page Monitor's "Auto Clicker" Not Work Sometimes?
 
