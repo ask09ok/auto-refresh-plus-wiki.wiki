@@ -9,9 +9,15 @@
 
 The Auto Clicker feature is still in development, and it may not work on certain web pages.
 
-If you encounter a link that doesn't work, please [**send us a bug report**](https://autorefresh.io/contact/) with the URL you were refreshing, the URL you were attempting to auto click, and the target text/regex you were using. Please make sure to select "Bug Report" in the Select Reason dropdown. We'll review the report and get back to you as soon as possible. 
+If you encounter a link that doesn't work, please follow these steps to send us a bug report:
 
-![Please make sure to select "Bug Report" in the Select Reason dropdown.](https://i.imgur.com/3emxws6.png)
+1. Go to the [contact section of our site](https://autorefresh.io/contact/):
+2. Fill in your name and email address.
+3. Select Bug Report from the Select Reason dropdown menu.
+4. Fill out the subject and message fields with all the relevant details, including the URL you were refreshing, the URL you were attempting to auto click, and the target text/regex you were using.
+4. Click Submit.
+
+We'll review the report and get back to you as soon as possible. 
 <br/><br/>
 
 ### Can Auto Refresh Pro Fill Out Captchas for Me?
