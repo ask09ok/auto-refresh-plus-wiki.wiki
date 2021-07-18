@@ -65,10 +65,11 @@ Toggles the Predefined URL feature. When you type a URL into this window, auto-r
 ## Countdown
 ![The Countdown Menu](https://i.imgur.com/L76QHRd.png)
 ### Enable Countdown Mode
-Toggles the [**Countdown**](#countdown) section of the [**Popup Menu**](#popup-menu). Using the Countdown feature on a page will begin auto-refreshing it after a certain amount of time or at a specified time and date.<br/><br/>
+Toggles the [**Countdown**](#countdown) section of the [**Popup Menu**](#popup-menu). Using the Countdown feature on a page lets you begin auto-refreshing it after a certain amount of time or at a specified time and date.<br/><br/>
 ## Page Monitor
 ![The Page Monitor Menu](https://i.imgur.com/y0UKBNh.png)
 ### Default Target Text
+With every refresh, ARP will search the page for the text string(s) typed into the window.
 ### Page Monitor Pattern
 ### Play Sound
 ### Sound Length
