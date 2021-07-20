@@ -43,7 +43,7 @@
 ## Time Interval
 ![The Time Interval Menu](https://i.imgur.com/QCDyHjW.png)
 ### Default Time Interval
-Sets the **Default Time Interval** between auto-refreshes. You can select from the **Default Time Interval** and custom time intervals in the [Popup Menu](#popup-menu).
+Sets the default time interval between autorefreshes. Select from the default time interval and custom time intervals in the [Popup Menu](#popup-menu).
 ### Enable Random Interval
 Toggles the **Random Interval** feature. You can set a minimum and maximum time in between auto-refreshes and ARP will auto-refresh the page at a random time within the defined range.<br/><br/>
 ## Autostart
@@ -59,7 +59,7 @@ Toggles Autostart when any of the URLs in the [**Auto Start URLs**](#auto-start-
 ## Predefined
 ![The Predefined Menu](https://i.imgur.com/vgKt4vk.png)
 ### Predefined Text
-Toggles the Predefined Text feature. You can type one or more text strings into the window, separated by the Enter key, and ARP will begin auto-refreshing any opened pages that contain a match. Supports regex.
+Toggles the Predefined Text feature. You can type one or more text strings into the window, separated by the Enter key, and ARP will begin auto-refreshing any opened pages that contain a match. Supports [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
 ### Predefined URL
 Toggles the Predefined URL feature. When you type a URL into this window, auto-refreshing any page will redirect to the Predefined URL and begin auto-refreshing it instead of the original page. Unlike [**Predefined Text**](#predefined-text), you cannot enter multiple URLs in this window.<br/><br/>
 ## Countdown
