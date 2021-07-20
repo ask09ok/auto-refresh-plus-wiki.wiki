@@ -33,10 +33,10 @@ ARP requires access to your [**browsing history**](https://developer.chrome.com/
 
 ### Why are my "Page Monitor" emails going into my spam box?
 
-Email providers may flag ARP's email alert feature as suspicious activity and relegate your alerts to the spam folder. Prevent this by safelisting ARP's email server, autorefresh.io. For example, follow the following steps to whitelist ARP's email server on Gmail.
+Email providers may flag ARP's email alert feature as suspicious activity and relegate your alerts to the spam folder. Prevent this by safelisting ARP's email server, autorefresh.io. For example, follow the following steps to safelist ARP's email server on Gmail.
 
 1. Click the **"Show search options"** icon at the right of the **email search field**.
-2. Type autorefresh.io into the **From** field.
+2. Type autorefresh.io< into the **From** field.
 3. Click **Create filter**.
 4. Check the **Never send it to Spam** box.
 5. Click **Create filter**.
