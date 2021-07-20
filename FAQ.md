@@ -7,7 +7,7 @@
 
 ### Why does the Page Monitor's Auto Clicker not work sometimes?
 
-The Auto Clicker feature is still in development, and it may not work on certain web pages.
+The Auto Clicker feature is still in development. The feature may not work on certain web pages.
 
 If you encounter a link that doesn't work, please follow these steps to send us a bug report:
 
@@ -28,7 +28,7 @@ Sadly, no. ARP only refreshes webpages, and cannot be used to pass captcha tests
   
 ### What permissions does Auto Refresh Plus require?
 
-ARP requires access to your [browsing history](https://developer.chrome.com/docs/extensions/reference/history/) to search for text in websites. It also requires access to [notifications](https://developer.chrome.com/docs/extensions/reference/notifications/) to notify you for events like the Page Monitor feature finding a match, or the Countdown feature reaching zero.
+ARP requires access to your [browsing history](https://developer.chrome.com/docs/extensions/reference/history/) to search for text in websites. ARP also requires access to [notifications](https://developer.chrome.com/docs/extensions/reference/notifications/) to notify you for events like the Page Monitor feature finding a match, or the Countdown feature reaching zero.
 <br/><br/>
 
 ### Why are my Page Monitor emails going into my spam box?
