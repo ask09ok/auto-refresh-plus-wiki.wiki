@@ -1,6 +1,6 @@
 * [Why does the Page Monitor's "Auto Clicker" not work sometimes?](#why-does-the-page-monitors-auto-clicker-not-work-sometimes)
-* [Can Auto Refresh Pro fill out captchas for me?](#can-auto-refresh-pro-fill-out-captchas-for-me)
-* [What permissions does Auto Refresh Pro require?](#what-permissions-does-auto-refresh-pro-require)
+* [Can Auto Refresh Plus fill out captchas for me?](#can-auto-refresh-pro-fill-out-captchas-for-me)
+* [What permissions does Auto Refresh Plus require?](#what-permissions-does-auto-refresh-pro-require)
 * [Why are my "Page Monitor" emails going into my spam box?](#why-are-my-page-monitor-emails-going-into-my-spam-box)
 
 ---
@@ -21,12 +21,12 @@ If you encounter a link that doesn't work, please follow these steps to send us 
 We'll review the report and get back to you as soon as possible. 
 <br/><br/>
 
-### Can Auto Refresh Pro fill out captchas for me?
+### Can Auto Refresh Plus fill out captchas for me?
 
 Sadly, no. ARP only refreshes webpages, and cannot be used to pass captcha tests.
 <br/><br/>  
   
-### What permissions does Auto Refresh Pro require?
+### What permissions does Auto Refresh Plus require?
 
 ARP requires access to your [**browsing history**](https://developer.chrome.com/docs/extensions/reference/history/) to search for text in websites. It also requires access to [**notifications**](https://developer.chrome.com/docs/extensions/reference/notifications/) to notify you for events like the Page Monitor feature finding a match, or the Countdown feature reaching zero.
 <br/><br/>
