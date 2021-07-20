@@ -12,9 +12,9 @@ The Auto Clicker feature is still in development, and it may not work on certain
 If you encounter a link that doesn't work, please follow these steps to send us a bug report:
 
 1. Go to the [Contact](https://autorefresh.io/contact/) section of our site.
-2. Fill in your **name** and **email address**.
+2. Fill in the **Name** and **Email** fields.
 3. Select **Bug Report** from the **Select Reason** dropdown menu.
-4. Fill out the **subject** and **message** fields with all the relevant details, including the URL you were refreshing, the URL you were attempting to auto click, and the target text/[regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) you were using.
+4. Fill out the **Subject** and **Message** fields with all the relevant details, including the URL you were refreshing, the URL you were attempting to auto click, and the target text/[regular expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) you were using.
 4. Click **Submit**.
 
 We'll review the report and get back to you as soon as possible. 
