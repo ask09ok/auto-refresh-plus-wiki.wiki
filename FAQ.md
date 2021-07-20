@@ -35,10 +35,10 @@ ARP requires access to your [**browsing history**](https://developer.chrome.com/
 
 Email providers may flag ARP's email alert feature as suspicious activity and relegate your alerts to the spam folder. Prevent this by safelisting ARP's email server, autorefresh.io. For example, follow the following steps to safelist ARP's email server on Gmail.
 
-1. Click the **"Show search options"** icon at the right of the **email search field**.
-2. Type autorefresh.io< into the **From** field.
+1. Click the **"Show search options"** icon at the right of the **Search mail** field.
+2. Type autorefresh.io into the **From** field.
 3. Click **Create filter**.
-4. Check the **Never send it to Spam** box.
+4. Select **Never send it to Spam**.
 5. Click **Create filter**.
 
 ![Gmail ARP safelist walkthrough](https://i.imgur.com/OtIbWlD.gif)
