@@ -41,7 +41,7 @@ Email providers may flag ARP's email alert feature as suspicious activity and re
 4. Select **Never send it to Spam**.
 5. Click **Create filter**.
 
-![Gmail ARP safelist walkthrough](https://i.imgur.com/OtIbWlD.gif)
+![""](https://i.imgur.com/OtIbWlD.gif)
 
 ---
 <br/><br/>
