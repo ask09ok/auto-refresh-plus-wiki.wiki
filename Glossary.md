@@ -41,11 +41,10 @@
 <br/><br/>
 # Options Menu
 ## Time Interval
-![The Time Interval Menu](https://i.imgur.com/QCDyHjW.png)
 ### Default Time Interval
-Sets the default time interval between autorefreshes. Select from the default time interval and custom time intervals in the [Popup Menu](#popup-menu).
+Sets the default time interval, in seconds, between auto-refreshes. Select from the default time interval and custom time intervals in the [Popup Menu](#popup-menu).
 ### Enable Random Interval
-Toggles the **Random Interval** feature. You can set a minimum and maximum time in between auto-refreshes and ARP will auto-refresh the page at a random time within the defined range.<br/><br/>
+Toggles the **Random Interval** feature in the [Popup Menu](#popup-menu). Based on the minimum and maximum time in seconds set in the [Popup Menu](#popup-menu), ARP auto-refreshes the page at a random time within that defined range.<br/><br/>
 ## Autostart
 ![The Autostart Menu](https://i.imgur.com/FH5rQwc.png)
 ### Auto Start URLs
