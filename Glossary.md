@@ -44,17 +44,18 @@
 ### Default Time Interval
 Sets the default time interval, in seconds, between auto-refreshes. Select from the default time interval and custom time intervals in the [Popup Menu](#popup-menu).
 ### Enable Random Interval
-Toggles the **Random Interval** feature in the [Popup Menu](#popup-menu). Based on the minimum and maximum time in seconds set in the [Popup Menu](#popup-menu), ARP auto-refreshes the page at a random time within that defined range.<br/><br/>
+Toggles the Random Interval feature in the [Popup Menu](#popup-menu). Based on the minimum and maximum time in seconds set in the [Popup Menu](#popup-menu), ARP auto-refreshes the page at a random time within that defined range.<br/><br/>
 ## Autostart
 ![The Autostart Menu](https://i.imgur.com/FH5rQwc.png)
 ### Auto Start URLs
-Toggles the **Autostart** feature. You can enter URLs in the window to auto-refresh them when they are opened according to the [**Default Time Interval**](#default-time-interval). Enter URLs one per line, separated by the enter key. The protocol of the URL (http://, etc) is not necessary.
+Toggles the Autostart feature. Enter URLs in the window to auto-refresh them when they are opened, according to the [default time interval](#default-time-interval). Enter URLs one per line, separated by the enter key. The protocol of the URL (for example, http://) is not necessary.
 
-**Auto Start URLs** does not auto-refresh URLs by itself; you must toggle the [**Refresh on Browser Start**](#refresh-on-browser-start) and/or [**Refresh on URLs Opening**](#refresh-on-urls-opening) switch on along with this switch for the **Autostart** feature to work.
+Toggling on Auto Start URLs doesn't auto-refresh URLs by itself; it enables [Refresh on Browser Start](#refresh-on-browser-start) and [Refresh on URLs Opening](#refresh-on-urls-opening).
 ### Refresh On Browser Start
-Toggles opening a tab for each **Autostart** URL when the browser is opened. Once opened, each tab will begin auto-refreshing.
+Toggles opening an auto-refreshing tab for each URL in the **Auto Start URLs** field after initializing the browser. 
 ### Refresh On URLs Opening
-Toggles Autostart when any of the URLs in the [**Auto Start URLs**](#auto-start-urls) window are opened.<br/><br/>
+Toggles automatically auto-refreshing any URLs in the **Auto Start URLs**(#auto-start-urls) field after navigating to them.
+<br/><br/>
 ## Predefined
 ![The Predefined Menu](https://i.imgur.com/vgKt4vk.png)
 ### Predefined Text
