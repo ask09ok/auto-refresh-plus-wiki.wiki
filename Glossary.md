@@ -46,26 +46,23 @@ Sets the default time interval, in seconds, between auto-refreshes. Select from 
 ### Enable Random Interval
 Toggles the Random Interval feature in the [Popup Menu](#popup-menu). Based on the minimum and maximum time in seconds set in the [Popup Menu](#popup-menu), ARP auto-refreshes the page at a random time within that defined range.<br/><br/>
 ## Autostart
-![The Autostart Menu](https://i.imgur.com/FH5rQwc.png)
 ### Auto Start URLs
-Toggles the Autostart feature. Enter URLs in the window to auto-refresh them when they are opened, according to the [default time interval](#default-time-interval). Enter URLs one per line, separated by the enter key. The protocol of the URL (for example, http://) is not necessary.
+Toggles the Autostart feature. Enter URLs one per line, separated by the enter key. The protocol of the URL (for example, http://) isn't necessary.
 
 Toggling on Auto Start URLs doesn't auto-refresh URLs by itself; it enables [Refresh on Browser Start](#refresh-on-browser-start) and [Refresh on URLs Opening](#refresh-on-urls-opening).
 ### Refresh On Browser Start
-Toggles opening an auto-refreshing tab for each URL in the **Auto Start URLs** field after initializing the browser. 
+Toggles Refresh On Browser Start. Initializing the browser opens an auto-refreshing tab for each URL in the **Auto Start URLs** field, refreshing on the default time interval.
 ### Refresh On URLs Opening
-Toggles automatically auto-refreshing any URLs in the **Auto Start URLs**(#auto-start-urls) field after navigating to them.
+Toggles Refresh On URLs Opening. Navigating to any URL in the **Auto Start URLs** begins auto-refreshing that URL on the default time interval.
 <br/><br/>
 ## Predefined
-![The Predefined Menu](https://i.imgur.com/vgKt4vk.png)
 ### Predefined Text
-Toggles the Predefined Text feature. You can type one or more text strings into the window, separated by the Enter key, and ARP will begin auto-refreshing any opened pages that contain a match. Supports [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
+Toggles the Predefined Text feature. Type one or more text strings into the window, separated by the Enter key, to auto-refresh any opened pages that contain a match. Supports [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
 ### Predefined URL
-Toggles the Predefined URL feature. When you type a URL into this window, auto-refreshing any page will redirect to the Predefined URL and begin auto-refreshing it instead of the original page. Unlike [**Predefined Text**](#predefined-text), you cannot enter multiple URLs in this window.<br/><br/>
+Toggles the Predefined URL feature. Redirects any auto-refreshed page to the URL in the **Predefined URL** field and begins auto-refreshing it instead of the original page. Unlike [Predefined Text](#predefined-text), you cannot enter multiple URLs in this window.<br/><br/>
 ## Countdown
-![The Countdown Menu](https://i.imgur.com/L76QHRd.png)
 ### Enable Countdown Mode
-Toggles the [**Countdown**](#countdown) section of the [**Popup Menu**](#popup-menu). Using the Countdown feature on a page lets you begin auto-refreshing it after a certain amount of time or at a specified time and date.<br/><br/>
+Toggles the [Countdown](#countdown) section of the [Popup Menu](#popup-menu). Using the Countdown feature on a page begins auto-refreshing it after a certain amount of time, or at a specified time and date.<br/><br/>
 ## Page Monitor
 ![The Page Monitor Menu](https://i.imgur.com/y0UKBNh.png)
 ### Default Target Text
