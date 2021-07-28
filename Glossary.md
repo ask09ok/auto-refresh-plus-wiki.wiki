@@ -53,9 +53,9 @@ Toggling on Auto Start URLs doesn't auto-refresh URLs by itself; it enables [Ref
 ### Refresh On Browser Start
 Toggles Refresh On Browser Start. Initializing the browser opens an auto-refreshing tab for each URL in the **Auto Start URLs** field, refreshing on the default time interval.
 ### Refresh On URLs Opening
-Toggles Refresh On URLs Opening. Navigating to any URL in the **Auto Start URLs** begins auto-refreshing that URL on the default time interval.
+Toggles Refresh On URLs Opening. Navigating to any URL in the **Auto Start URLs** field auto-refreshes that URL on the default time interval.
 <br/><br/>
-## Predefined
+<h2 id="predefined">Predefined</h2>
 ### Predefined Text
 Toggles the Predefined Text feature. Type one or more text strings into the window, separated by the Enter key, to auto-refresh any opened pages that contain a match. Supports [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
 ### Predefined URL
@@ -64,9 +64,9 @@ Toggles the Predefined URL feature. Redirects any auto-refreshed page to the URL
 ### Enable Countdown Mode
 Toggles the [Countdown](#countdown) section of the [Popup Menu](#popup-menu). Using the Countdown feature on a page begins auto-refreshing it after a certain amount of time, or at a specified time and date.<br/><br/>
 ## Page Monitor
-![The Page Monitor Menu](https://i.imgur.com/y0UKBNh.png)
+![The Page Monitor Menu]
 ### Default Target Text
-With every refresh, ARP will search the page for the text string(s) typed into the window.
+Enter one or more text strings into the window to have ARP search every auto-refreshing page for a match, or lack of a match, depending on the [Page Monitor Pattern](#page-monitor-pattern) setting. For viable formats of text to enter, refer to [Supported Expressions](https://autorefresh.io/expressions/).
 ### Page Monitor Pattern
 ### Play Sound
 ### Sound Length
