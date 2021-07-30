@@ -40,20 +40,23 @@
 ***
 <br/><br/>
 # Options Menu
+The option menu lets you configure settings for features in the popup menu. You can also set default parameters for various fields in the popup menu, and even enable entirely new features for it.
 ## Time Interval
+Lets you set the default time interval between autorefreshes, as well as toggle the random interval feature on or off. For more information on the time interval, go to the Popup Menu Time Interval section.
 ### Default Time Interval
-Sets the default time interval, in seconds, between auto-refreshes. Select from the default time interval and custom time intervals in the [Popup Menu](#popup-menu).
+Sets the default time interval, in seconds, between autorefreshes. The default time interval appears as an editable field in the popup menu's **Time Interval** section, below the preset **Time Interval** options.
 ### Enable Random Interval
-Toggles the Random Interval feature in the [Popup Menu](#popup-menu). Based on the minimum and maximum time in seconds set in the [Popup Menu](#popup-menu), ARP auto-refreshes the page at a random time within that defined range.<br/><br/>
+Toggles the random interval feature. **Random Interval** won't appear as an option in the popup menu unless this option is toggled on. For more information on random interval, go to the Popup Menu Time Interval section.<br/><br/>
 ## Autostart
+Lets you toggle autostart for chosen URLs. Autostart autorefreshes URLs you type into the field on certain conditions, like when the browser initializes or when you navigate to an autostart URL.
 ### Auto Start URLs
-Toggles the Autostart feature. Enter URLs one per line, separated by the enter key. The protocol of the URL (for example, http://) isn't necessary.
+Toggles the autostart feature. Enter URLs you want to autostart one per line, separated by the enter key. The protocol of the URL (for example, http://) isn't necessary.
 
-Toggling on Auto Start URLs doesn't auto-refresh URLs by itself; it enables [Refresh on Browser Start](#refresh-on-browser-start) and [Refresh on URLs Opening](#refresh-on-urls-opening).
+Turning on this toggle doesn't autostarting the URLs by itself. Instead, it enables autostarting them with **Refresh on Browser Start** and **Refresh on URLs Opening**.
 ### Refresh On Browser Start
-Toggles Refresh On Browser Start. Initializing the browser opens an auto-refreshing tab for each URL in the **Auto Start URLs** field, refreshing on the default time interval.
+Toggles autorefreshing **Auto Start URLs** on browser start. Upon initializing, the browser opens an autorefreshing tab for each URL, refreshing them on the default time interval.
 ### Refresh On URLs Opening
-Toggles Refresh On URLs Opening. Navigating to any URL in the **Auto Start URLs** field auto-refreshes that URL on the default time interval.
+Toggles autorefreshing **Auto Start URLs** when you navigate to them. Navigating to any of the URLs in the **Auto Start URLs** field autorefreshes that URL on the default time interval.
 <br/><br/>
 <h2 id="predefined">Predefined</h2>
 ### Predefined Text
@@ -71,3 +74,11 @@ Enter one or more text strings into the window to have ARP search every auto-ref
 ### Play Sound
 ### Sound Length
 ### Email Alerting
+
+
+---
+
+## Time Interval
+When you activate auto-refresh for a tab, it automatically refreshes at a set interval until the tab is closed or you open the Popup Menu and click the **Stop** button. 
+
+Keeping the tab open but navigating to a new URL, whether by manually navigating to one or clicking a link, doesn't stop auto-refreshing the tab. It resets the existing time interval and auto-refreshes the new URL instead.
