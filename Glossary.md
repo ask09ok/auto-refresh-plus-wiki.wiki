@@ -54,9 +54,9 @@ Toggles the autostart feature. Enter URLs you want to autostart one per line, se
 
 Turning on this toggle doesn't autostarting the URLs by itself. Instead, it enables autostarting them with **Refresh on Browser Start** and **Refresh on URLs Opening**.
 ### Refresh On Browser Start
-Toggles autorefreshing **Auto Start URLs** on browser start. Upon initializing, the browser opens an autorefreshing tab for each URL, refreshing them on the default time interval.
+Toggles autorefreshing **Auto Start URLs** on browser start. Upon initializing, the browser will open an autorefreshing tab for each URL on the default time interval.
 ### Refresh On URLs Opening
-Toggles autorefreshing **Auto Start URLs** when you navigate to them. Navigating to any of the URLs in the **Auto Start URLs** field autorefreshes that URL on the default time interval.
+Toggles autorefreshing **Auto Start URLs** when you navigate to them. Navigating to any of the URLs in the **Auto Start URLs** field will autorefresh that URL on the default time interval.
 <br/><br/>
 <h2 id="predefined">Predefined</h2>
 ### Predefined Text
