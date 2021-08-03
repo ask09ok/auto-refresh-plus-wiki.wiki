@@ -71,14 +71,21 @@ The **Countdown** button only appears in the popup menu when **Enable Countdown 
 ### Enable Countdown Mode
 Toggles the countdown section in the popup menu. Using the countdown feature on a page begins autorefreshing it after a custom amount of time, or at a specified time and date. For more information on countdown, go to the Popup Menu Countdown section.<br/><br/>
 ## Page Monitor
-The page monitor feature lets you monitor an autorefreshing tab for one or more text strings. For example, you could search for "IN STOCK" on the page of an online store item that's sold out. After the page monitor finds a match in a tab, it focuses that tab.
+The page monitor feature lets you monitor an autorefreshing tab for one or more text strings. For example, you could search for "IN STOCK" on the page of an online store item that's sold out. After the page monitor finds a match in a tab, it focuses that tab. For more information on the page monitor, go to the Popup Menu Page Monitor section.
 ### Default Target Text
-Enter one or more text strings into the window to have ARP search every autorefreshing page for a match, or lack of a match, depending on the [Page Monitor Pattern](#page-monitor-pattern) setting. For viable formats of text to enter, refer to [Supported Expressions](https://autorefresh.io/expressions/).
+Enter one or more text strings into the window to have ARP search every autorefreshing tab for a match to any of the strings. For viable formats of text to enter, refer to [Supported Expressions](https://autorefresh.io/expressions/).
 ### Page Monitor Pattern
+Lets you choose whether to be notified when ARP finds the target text or when it loses the target text. For example, you can enter "Out of Stock" into the **Default Target Text** field and choose to be notified when the target text is lost.
 ### Play Sound
+You can choose to have ARP play a sound when a match is found, in addition to focusing the tab. You can select between playing no sound (the default), a one second long chime, a six second long tune, or a sound of your own choosing from a URL. You can also select the desired volume for the sound, and test out the sound as well.
 ### Sound Length
+Lets you choose how long the sound chosen in **Play Sound** will play when the page monitor finds a match. By default, the sound will loop until you click the **Auto Refresh Plus** extension button in the Extensions bar, but you can also choose to make it play just once, or for a length of time of your choosing.
 ### Email Alerting
-
+Enter an email address to have ARP send an email notification to it when a match is found. You can only enter one address.<br/><br/>
+##Custom Scripts
+##Hotkeys
+##Reset settings
+Click the **Reset Settings** button to reset all ARP settings to their default. This button does not ask for confirmation after you click it, so be absolutely certain you want to reset your settings before clicking.
 
 ---
 
