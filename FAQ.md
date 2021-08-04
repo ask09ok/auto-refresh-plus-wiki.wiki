@@ -1,7 +1,7 @@
-* [Why does the Page Monitor's Auto Clicker not work sometimes?](#why-does-the-page-monitors-auto-clicker-not-work-sometimes)
+* [Why does the page monitor's auto clicker not work sometimes?](#why-does-the-page-monitors-auto-clicker-not-work-sometimes)
 * [Can Auto Refresh Plus (ARP) fill out captchas for me?](#can-auto-refresh-pro-fill-out-captchas-for-me)
 * [What permissions does ARP require?](#what-permissions-does-auto-refresh-pro-require)
-* [Why are my Page Monitor emails going into my spam box?](#why-are-my-page-monitor-emails-going-into-my-spam-box)
+* [Why are my page monitor emails going into my spam box?](#why-are-my-page-monitor-emails-going-into-my-spam-box)
 * [Why doesn't clicking the ARP extension button stop the Page Monitor notification chime?](#why-doesnt-clicking-the-arp-extension-button-stop-the-page-monitor-notification-chime)
 
 ---
